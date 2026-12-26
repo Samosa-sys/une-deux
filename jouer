@@ -1,0 +1,6 @@
+#!/bin/bash
+# Lance Une-Deux (double-clic ou ./jouer) : la version compilée si elle est là, sinon le projet avec Godot
+cd "$(dirname "$0")" || exit 1; E=export/Une-Deux-5.1.x86_64
+if [ -f "$E" ]; then chmod +x "$E"; exec "./$E" "$@"; fi
+[ -d .godot ] || godot --headless --import >/dev/null 2>&1      # premier lancement : prépare les images et les sons
+exec godot --path . "$@"

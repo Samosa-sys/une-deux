@@ -1,0 +1,15 @@
+# Godot
+.godot/
+# versions compilées, trop lourdes pour le dépôt
+export/*
+!export/.gdignore
+*.apk
+*.idsig
+# clé de signature Android : ne doit jamais être en ligne
+outils/android/
+*.keystore
+mot-de-passe
+# parties enregistrées
+sauvegarde.json
+une-deux-*.json
+__pycache__/
